@@ -1,4 +1,4 @@
-**# Refreshi** 
+**# Refreshi**
 
 
 
@@ -26,11 +26,11 @@
 
 **2. \*\*Browse Surprise Bags\*\* - Choose from three categories:**
 
-   **- Bakery (bread, pastries, baked goods)**
+**- Bakery (bread, pastries, baked goods)**
 
-   **- Deli (cheeses, meats, prepared foods)**
+**- Deli (cheeses, meats, prepared foods)**
 
-   **- Vegetables (fresh produce)**
+**- Vegetables (fresh produce)**
 
 **3. \*\*Order \& Choose\*\* - Pick Collection for easy pickup or Delivery to your door**
 
@@ -128,5 +128,5 @@
 
 
 
-
+**Contact: rm.taunyane3@gmail.com**
 
